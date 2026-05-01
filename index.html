@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamStay Hotel Reservation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <p class="eyebrow">Luxury Stays</p>
+        <h1>DreamStay Hotel</h1>
+        <p class="tagline">Sea views, premium service, and unforgettable stays on Paradise Island.</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section section">
+      <div class="hero-copy">
+        <p class="eyebrow">Escape & Relax</p>
+        <h2>Book your dream hotel stay today</h2>
+        <p>Reserve a room in seconds and receive a beautiful reservation receipt instantly.</p>
+        <button onclick="document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' })">Book Now</button>
+      </div>
+      <div class="hero-image">
+        <div class="hero-box">
+          <p>Special Offer</p>
+          <h3>20% off stays for April</h3>
+          <span>Use code DREAM20</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="section room-section">
+      <div class="section-header">
+        <h2>Room Collection</h2>
+        <p>Choose from our comfortable standard rooms, luxurious deluxe rooms, or premium suites.</p>
+      </div>
+      <div class="room-list" id="roomList"></div>
+    </section>
+
+    <section id="reserve" class="section reserve-section">
+      <div class="section-header">
+        <h2>Make a Reservation</h2>
+        <p>Fill in your details to secure your room and view your reservation receipt instantly.</p>
+      </div>
+      <div class="reserve-grid">
+        <div class="reserve-panel">
+          <form id="reservationForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+
+            <div class="date-row">
+              <div>
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" name="checkin" required>
+              </div>
+              <div>
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" name="checkout" required>
+              </div>
+            </div>
+
+            <label for="room">Room Type</label>
+            <select id="room" name="room" required>
+              <option value="standard">Standard Room</option>
+              <option value="deluxe">Deluxe Room</option>
+              <option value="suite">Suite</option>
+            </select>
+
+            <button type="submit">Reserve Now</button>
+          </form>
+        </div>
+
+        <aside class="receipt-panel">
+          <div class="receipt-card hidden" id="receiptCard">
+            <div class="receipt-header">
+              <div>
+                <p class="receipt-label">Reservation Receipt</p>
+                <p class="receipt-subtitle">DreamStay Hotel</p>
+              </div>
+              <span id="receiptStatus">Confirmed</span>
+            </div>
+            <div class="receipt-body" id="receiptBody">
+              <p class="receipt-note">Your reservation details will appear here after booking.</p>
+            </div>
+            <div class="receipt-actions">
+              <button id="downloadReceiptBtn" class="download-button hidden">Print Receipt</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Reach out for special group bookings or concierge assistance.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <h3>Email</h3>
+          <p>info@dreamstay.com</p>
+        </div>
+        <div>
+          <h3>Phone</h3>
+          <p>+1 (555) 123-4567</p>
+        </div>
+        <div>
+          <h3>Address</h3>
+          <p>123 Ocean View, Paradise Island</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DreamStay Hotel. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
